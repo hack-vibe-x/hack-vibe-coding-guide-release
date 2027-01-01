@@ -2,10 +2,16 @@ Hack Vibe Academy (옛 이름: 바이브코딩 길잡이, VibeCodingGuide)
 Copyright 2026 hack-vibe-x
 
 This product is licensed under the Apache License, Version 2.0,
-except for the paid course content described below.
+except for the paid content described below.
 
-The beginner, intermediate and advanced course content (초급·중급·고급),
-which is included in encrypted form and opened with a purchase code, and the
-purchase codes themselves are NOT licensed under the Apache License.
+The following are NOT licensed under the Apache License:
+
+- the beginner, intermediate and advanced course content (초급·중급·고급)
+- the Prompt Practice content (프롬프트 연습), including its exercises,
+  model answers and grading rules
+- the purchase codes themselves
+
+The course and Prompt Practice content is included in encrypted form and
+opened with a purchase code.
 All rights reserved. They may be used only by the purchaser and may not be
 redistributed.
